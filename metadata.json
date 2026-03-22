@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Architect v1",
+  "description": "An intelligent CV builder that generates tailored questions and structures your resume for ATS success using Gemini AI.",
+  "requestFramePermissions": []
+}
